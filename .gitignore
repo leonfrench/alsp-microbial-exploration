@@ -1,0 +1,12 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+Rplots.pdf
+*.sra
+*.bam
+*.fq
+*.fastq
+*.mmi
+worker_states/
+*.lock

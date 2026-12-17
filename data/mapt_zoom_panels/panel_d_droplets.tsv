@@ -1,0 +1,10 @@
+row_idx	droplet_label	group_split	tx_MAPT	gen_MAPT	other_ax31	other_ax31_txt	pm_reads	pm_umis	pm_txt	tx_tot_umis	spliced_pct	mt_pct	knn_ct
+1	PF wm | TTAGGCAC…	tx_MAPT+	2	0	0	0	1	1	1 (1)	41	4.2	7.3	Glut. neuron
+2	PF wm | GAGGCAAT…	tx_MAPT+	1	0	1	1 (KIF1C)	2	1	2 (1)	192	0.0	45.8	Glut. neuron
+3	PF wm | GACAGCCC…	tx_MAPT+	1	0	0	0	1	1	1 (1)	162	0.3	3.1	Oligo
+4	PF gm | AGACCCGG…	tx_MAPT+	1	0	0	0	2	1	2 (1)	325	2.1	5.8	Oligo
+5	PF gm | TGTCCTGC…	tx_MAPT+	1	0	0	0	1	1	1 (1)	39	2.6	0.0	Oligo
+6	PF gm | TGAGGAGC…	tx_MAPT+	1	0	0	0	2	1	2 (1)	36	0.0	0.0	Astro
+7	PAR wm | CTCAGAAC…	tx_MAPT+	1	0	0	0	5	1	5 (1)	26	6.3	0.0	Oligo
+8	PF gm | CTCAGTCG…	gen_only	0	1	0	0	3	1	3 (1)	282	0.8	3.9	Oligo
+9	MTL wm | AGCTACAA…	gen_only	0	1	0	0	1	1	1 (1)	56	5.2	1.8	Oligo

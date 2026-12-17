@@ -1,0 +1,31 @@
+normalized_name	method	scope	n_alsp_donors	n_control_donors	n_allocations	rank_biserial	p_two_sided	p_alsp_higher	p_alsp_lower	mean_alsp	mean_control	median_alsp	median_control	raw_sum_alsp	raw_sum_control	variable	q_two_sided	alsp_detected_ge1	control_detected_ge1	fisher_p_ge1	fisher_q_ge1	alsp_detected_ge3	control_detected_ge3	fisher_p_ge3	fisher_q_ge3	alsp_detected_ge10	control_detected_ge10	fisher_p_ge10	fisher_q_ge10	targeted_q_alsp_higher_four_tests
+pasteurella multocida	CZID_NT	all_donors_mean	6	3	84	-0.33333333333333337	0.5714285714285714	0.8333333333333334	0.2857142857142857	0.0025149416666666665	0.0037318222222222225	0.0	0.004447566666666667	3.0	3.0	True	1.0	2	2	0.5238095238095238	1.0	0	0	1.0		0	0	1.0		1.0
+porcine bastrovirus	CZID_NT	all_donors_mean	6	3	84	0.0	1.0	1.0	1.0	0.0	0.0	0.0	0.0	0.0	0.0	False		0	0	1.0		0	0	1.0		0	0	1.0		1.0
+pasteurella multocida	CZID_NT	all_donors_median	6	3	84	-0.11111111111111116	1.0	0.6666666666666666	0.5833333333333334	0.0022356333333333335	0.0022493	0.0	0.0	3.0	3.0	True	1.0	2	2	0.5238095238095238	1.0	0	0	1.0		0	0	1.0		
+porcine bastrovirus	CZID_NT	all_donors_median	6	3	84	0.0	1.0	1.0	1.0	0.0	0.0	0.0	0.0	0.0	0.0	False		0	0	1.0		0	0	1.0		0	0	1.0		
+pasteurella multocida	CZID_NT	frontal_cortex	6	2	28	0.33333333333333326	1.0	0.5357142857142857	1.0	0.003352866666666667	0.0	0.0	0.0	3.0	0.0	True	1.0	2	0	1.0	1.0	0	0	1.0		0	0	1.0		
+porcine bastrovirus	CZID_NT	frontal_cortex	6	2	28	0.0	1.0	1.0	1.0	0.0	0.0	0.0	0.0	0.0	0.0	False		0	0	1.0		0	0	1.0		0	0	1.0		
+pasteurella multocida	CZID_NT	white_matter	4	2	15	-0.5	0.6666666666666666	1.0	0.3333333333333333	0.0	0.00667135	0.0	0.00667135	0.0	2.0	True	1.0	0	1	0.3333333333333333	0.8776758409785933	0	0	1.0		0	0	1.0		
+porcine bastrovirus	CZID_NT	white_matter	4	2	15	0.0	1.0	1.0	1.0	0.0	0.0	0.0	0.0	0.0	0.0	False		0	0	1.0		0	0	1.0		0	0	1.0		
+pasteurella multocida	CZID_NT	japan_only	2	3	10	-0.6666666666666667	0.6	1.0	0.3	0.0	0.0037318222222222225	0.0	0.004447566666666667	0.0	3.0	True	1.0	0	2	0.4000000000000001	0.9707231040564376	0	0	1.0		0	0	1.0		
+porcine bastrovirus	CZID_NT	japan_only	2	3	10	0.0	1.0	1.0	1.0	0.0	0.0	0.0	0.0	0.0	0.0	False		0	0	1.0		0	0	1.0		0	0	1.0		
+pasteurella multocida	STAT_self	all_donors_mean	6	3	84	0.16666666666666674	1.0	0.6666666666666666	1.0	0.0009088499821671689	0.0	0.0	0.0	14.0	0.0	True	1.0	1	0	1.0	1.0	1	0	1.0	1.0	1	0	1.0	1.0	1.0
+porcine bastrovirus	STAT_self	all_donors_mean	6	3	84	0.16666666666666674	1.0	0.6666666666666666	1.0	0.00013598805959562482	0.0	0.0	0.0	2.0	0.0	True	1.0	1	0	1.0	1.0	0	0	1.0		0	0	1.0		1.0
+pasteurella multocida	STAT_self	all_donors_median	6	3	84	0.0	1.0	1.0	1.0	0.0	0.0	0.0	0.0	14.0	0.0	False		1	0	1.0	1.0	1	0	1.0	1.0	1	0	1.0	1.0	
+porcine bastrovirus	STAT_self	all_donors_median	6	3	84	0.0	1.0	1.0	1.0	0.0	0.0	0.0	0.0	2.0	0.0	False		1	0	1.0	1.0	0	0	1.0		0	0	1.0		
+pasteurella multocida	STAT_self	frontal_cortex	6	2	28	0.0	1.0	1.0	1.0	0.0	0.0	0.0	0.0	0.0	0.0	False		0	0	1.0		0	0	1.0		0	0	1.0		
+porcine bastrovirus	STAT_self	frontal_cortex	6	2	28	0.0	1.0	1.0	1.0	0.0	0.0	0.0	0.0	0.0	0.0	False		0	0	1.0		0	0	1.0		0	0	1.0		
+pasteurella multocida	STAT_self	white_matter	4	2	15	0.0	1.0	1.0	1.0	0.0	0.0	0.0	0.0	0.0	0.0	False		0	0	1.0		0	0	1.0		0	0	1.0		
+porcine bastrovirus	STAT_self	white_matter	4	2	15	0.0	1.0	1.0	1.0	0.0	0.0	0.0	0.0	0.0	0.0	False		0	0	1.0		0	0	1.0		0	0	1.0		
+pasteurella multocida	STAT_self	japan_only	2	3	10	0.0	1.0	1.0	1.0	0.0	0.0	0.0	0.0	0.0	0.0	False		0	0	1.0		0	0	1.0		0	0	1.0		
+porcine bastrovirus	STAT_self	japan_only	2	3	10	0.5	0.8	0.4	1.0	0.00040796417878687444	0.0	0.00040796417878687444	0.0	2.0	0.0	True	1.0	1	0	0.4000000000000001	1.0	0	0	1.0		0	0	1.0		
+pasteurella multocida	STAT_total	all_donors_mean	6	3	84	0.16666666666666674	1.0	0.6666666666666666	1.0	0.0009088499821671689	0.0	0.0	0.0	14.0	0.0	True	1.0	1	0	1.0	1.0	1	0	1.0	1.0	1	0	1.0	1.0	
+porcine bastrovirus	STAT_total	all_donors_mean	6	3	84	0.16666666666666674	1.0	0.6666666666666666	1.0	0.00013598805959562482	0.0	0.0	0.0	2.0	0.0	True	1.0	1	0	1.0	1.0	0	0	1.0		0	0	1.0		
+pasteurella multocida	STAT_total	all_donors_median	6	3	84	0.0	1.0	1.0	1.0	0.0	0.0	0.0	0.0	14.0	0.0	False		1	0	1.0	1.0	1	0	1.0	1.0	1	0	1.0	1.0	
+porcine bastrovirus	STAT_total	all_donors_median	6	3	84	0.0	1.0	1.0	1.0	0.0	0.0	0.0	0.0	2.0	0.0	False		1	0	1.0	1.0	0	0	1.0		0	0	1.0		
+pasteurella multocida	STAT_total	frontal_cortex	6	2	28	0.0	1.0	1.0	1.0	0.0	0.0	0.0	0.0	0.0	0.0	False		0	0	1.0		0	0	1.0		0	0	1.0		
+porcine bastrovirus	STAT_total	frontal_cortex	6	2	28	0.0	1.0	1.0	1.0	0.0	0.0	0.0	0.0	0.0	0.0	False		0	0	1.0		0	0	1.0		0	0	1.0		
+pasteurella multocida	STAT_total	white_matter	4	2	15	0.0	1.0	1.0	1.0	0.0	0.0	0.0	0.0	0.0	0.0	False		0	0	1.0		0	0	1.0		0	0	1.0		
+porcine bastrovirus	STAT_total	white_matter	4	2	15	0.0	1.0	1.0	1.0	0.0	0.0	0.0	0.0	0.0	0.0	False		0	0	1.0		0	0	1.0		0	0	1.0		
+pasteurella multocida	STAT_total	japan_only	2	3	10	0.0	1.0	1.0	1.0	0.0	0.0	0.0	0.0	0.0	0.0	False		0	0	1.0		0	0	1.0		0	0	1.0		
+porcine bastrovirus	STAT_total	japan_only	2	3	10	0.5	0.8	0.4	1.0	0.00040796417878687444	0.0	0.00040796417878687444	0.0	2.0	0.0	True	1.0	1	0	0.4000000000000001	1.0	0	0	1.0		0	0	1.0		

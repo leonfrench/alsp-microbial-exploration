@@ -1,0 +1,19 @@
+Run	tax_id	name	nt_count	nt_rpm	nt_contigs	nt_contig_r	nt_percent_identity	nt_alignment_length	nr_count	nr_rpm	nr_contigs
+SRR33089488	747	Pasteurella multocida							3.0	0.0200162734972369	
+SRR33089489	747	Pasteurella multocida							1.0	0.0066721754816313	
+SRR33089490	747	Pasteurella multocida	2.0	0.0133427150410358			100.0	131.0			
+SRR33089492	747	Pasteurella multocida							1.0	0.0067489547826238	
+SRR33089493	747	Pasteurella multocida							1.0	0.0067513257713443	
+SRR33089494	747	Pasteurella multocida							15.0	0.1009181723702836	
+SRR33089496	747	Pasteurella multocida							11.0	0.0738940780520037	
+SRR33089497	747	Pasteurella multocida							3.0	0.0200298819131635	
+SRR33089503	747	Pasteurella multocida	2.0	0.0134137692690304			99.107	112.0			
+SRR33089504	747	Pasteurella multocida							1.0	0.0066700005107886	
+SRR33089506	747	Pasteurella multocida							1.0	0.0067010853171594	
+SRR33089508	747	Pasteurella multocida	1.0	0.0067034097537239			100.0	112.0	1.0	0.0067034097537239	
+SRR33089509	747	Pasteurella multocida	1.0	0.0067478847473161			100.0	113.0	2.0	0.0134957694946322	
+SRR33089511	747	Pasteurella multocida							7.0	0.0476870857363253	
+SRR33089512	747	Pasteurella multocida							1.0	0.0066727148153753	
+SRR33089513	747	Pasteurella multocida							8.0	0.0545932643485565	
+SRR33089514	747	Pasteurella multocida							11.0	0.0745197685296757	
+SRR33089515	747	Pasteurella multocida							15.0	0.1007602725299364	

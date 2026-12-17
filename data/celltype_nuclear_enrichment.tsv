@@ -1,0 +1,9 @@
+cell_type	obs_pm_nuclei	expected_sample_weighted	atlas_total_nuclei	rate_per_1k_total	alsp_obs_pm	alsp_atlas_nuclei	alsp_rate_per_1k	ctl_ad_obs_pm	ctl_ad_atlas_nuclei	ctl_ad_rate_per_1k	binomial_p
+oligodendrocyte	10	10.7	26882	0.372	6	10679	0.562	4	16203	0.247	0.8395
+astrocyte	6	7.33	19054	0.315	2	3852	0.519	4	15202	0.263	0.6617
+glutamatergic neuron	4	2.29	6015	0.665	3	1341	2.237	1	4674	0.214	0.2816
+inhibitory interneuron	2	0.89	2739	0.73	1	564	1.773	1	2175	0.46	0.2243
+oligodendrocyte precursor cell	1	1.33	3393	0.295	0	1512	0.0	1	1881	0.532	1.0
+vascular leptomeningeal cell	1	0.24	1060	0.943	1	163	6.135	0	897	0.0	0.214
+microglial cell	0	0.99	2018	0.0	0	898	0.0	0	1120	0.0	0.6243
+endothelial cell	0	0.22	586	0.0	0	155	0.0	0	431	0.0	1.0

@@ -1,0 +1,169 @@
+species	method	Run	donor	disease	tissue	raw_count	normalized_value
+Pasteurella multocida	CZID_NT	SRR33089488	ALSP-6	ALSP	white matter	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089489	ALSP-6	ALSP	occipital cortex	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089490	Control-2	Control	white matter	2.0	0.0133427
+Pasteurella multocida	CZID_NT	SRR33089491	Control-3	Control	cerebellum	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089492	Control-3	Control	frontal cortex	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089493	Control-3	Control	white matter	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089494	ALSP-1	ALSP	cerebellum	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089495	ALSP-1	ALSP	frontal cortex	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089496	ALSP-1	ALSP	occipital cortex	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089497	ALSP-6	ALSP	subcortical	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089498	ALSP-6	ALSP	frontal cortex	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089499	ALSP-5	ALSP	occipital cortex	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089500	ALSP-5	ALSP	white matter	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089501	ALSP-5	ALSP	subcortical	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089502	ALSP-5	ALSP	frontal cortex	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089503	ALSP-4	ALSP	frontal cortex	2.0	0.0134138
+Pasteurella multocida	CZID_NT	SRR33089504	Control-2	Control	frontal cortex	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089505	ALSP-3	ALSP	basal ganglia	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089506	ALSP-3	ALSP	parietal cortex	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089507	ALSP-3	ALSP	temporal cortex	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089508	ALSP-3	ALSP	frontal cortex	1.0	0.0067034
+Pasteurella multocida	CZID_NT	SRR33089509	Control-13	Control	occipital cortex	1.0	0.0067479
+Pasteurella multocida	CZID_NT	SRR33089510	ALSP-2	ALSP	white matter	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089511	ALSP-2	ALSP	occipital cortex	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089512	ALSP-2	ALSP	frontal cortex	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089513	ALSP-2	ALSP	cerebellum	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089514	ALSP-1	ALSP	white matter	0.0	0.0
+Pasteurella multocida	CZID_NT	SRR33089515	Control-2	Control	cerebellum	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089488	ALSP-6	ALSP	white matter	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089489	ALSP-6	ALSP	occipital cortex	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089490	Control-2	Control	white matter	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089491	Control-3	Control	cerebellum	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089492	Control-3	Control	frontal cortex	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089493	Control-3	Control	white matter	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089494	ALSP-1	ALSP	cerebellum	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089495	ALSP-1	ALSP	frontal cortex	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089496	ALSP-1	ALSP	occipital cortex	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089497	ALSP-6	ALSP	subcortical	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089498	ALSP-6	ALSP	frontal cortex	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089499	ALSP-5	ALSP	occipital cortex	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089500	ALSP-5	ALSP	white matter	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089501	ALSP-5	ALSP	subcortical	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089502	ALSP-5	ALSP	frontal cortex	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089503	ALSP-4	ALSP	frontal cortex	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089504	Control-2	Control	frontal cortex	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089505	ALSP-3	ALSP	basal ganglia	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089506	ALSP-3	ALSP	parietal cortex	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089507	ALSP-3	ALSP	temporal cortex	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089508	ALSP-3	ALSP	frontal cortex	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089509	Control-13	Control	occipital cortex	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089510	ALSP-2	ALSP	white matter	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089511	ALSP-2	ALSP	occipital cortex	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089512	ALSP-2	ALSP	frontal cortex	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089513	ALSP-2	ALSP	cerebellum	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089514	ALSP-1	ALSP	white matter	0.0	0.0
+Porcine bastrovirus	CZID_NT	SRR33089515	Control-2	Control	cerebellum	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089488	ALSP-6	ALSP	white matter	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089489	ALSP-6	ALSP	occipital cortex	14.0	0.021812399572012052
+Pasteurella multocida	STAT_self	SRR33089490	Control-2	Control	white matter	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089491	Control-3	Control	cerebellum	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089492	Control-3	Control	frontal cortex	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089493	Control-3	Control	white matter	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089494	ALSP-1	ALSP	cerebellum	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089495	ALSP-1	ALSP	frontal cortex	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089496	ALSP-1	ALSP	occipital cortex	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089497	ALSP-6	ALSP	subcortical	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089498	ALSP-6	ALSP	frontal cortex	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089499	ALSP-5	ALSP	occipital cortex	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089500	ALSP-5	ALSP	white matter	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089501	ALSP-5	ALSP	subcortical	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089502	ALSP-5	ALSP	frontal cortex	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089503	ALSP-4	ALSP	frontal cortex	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089504	Control-2	Control	frontal cortex	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089505	ALSP-3	ALSP	basal ganglia	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089506	ALSP-3	ALSP	parietal cortex	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089507	ALSP-3	ALSP	temporal cortex	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089508	ALSP-3	ALSP	frontal cortex	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089509	Control-13	Control	occipital cortex	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089510	ALSP-2	ALSP	white matter	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089511	ALSP-2	ALSP	occipital cortex	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089512	ALSP-2	ALSP	frontal cortex	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089513	ALSP-2	ALSP	cerebellum	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089514	ALSP-1	ALSP	white matter	0.0	0.0
+Pasteurella multocida	STAT_self	SRR33089515	Control-2	Control	cerebellum	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089488	ALSP-6	ALSP	white matter	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089489	ALSP-6	ALSP	occipital cortex	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089490	Control-2	Control	white matter	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089491	Control-3	Control	cerebellum	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089492	Control-3	Control	frontal cortex	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089493	Control-3	Control	white matter	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089494	ALSP-1	ALSP	cerebellum	2.0	0.0032637134302949955
+Porcine bastrovirus	STAT_self	SRR33089495	ALSP-1	ALSP	frontal cortex	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089496	ALSP-1	ALSP	occipital cortex	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089497	ALSP-6	ALSP	subcortical	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089498	ALSP-6	ALSP	frontal cortex	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089499	ALSP-5	ALSP	occipital cortex	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089500	ALSP-5	ALSP	white matter	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089501	ALSP-5	ALSP	subcortical	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089502	ALSP-5	ALSP	frontal cortex	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089503	ALSP-4	ALSP	frontal cortex	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089504	Control-2	Control	frontal cortex	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089505	ALSP-3	ALSP	basal ganglia	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089506	ALSP-3	ALSP	parietal cortex	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089507	ALSP-3	ALSP	temporal cortex	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089508	ALSP-3	ALSP	frontal cortex	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089509	Control-13	Control	occipital cortex	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089510	ALSP-2	ALSP	white matter	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089511	ALSP-2	ALSP	occipital cortex	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089512	ALSP-2	ALSP	frontal cortex	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089513	ALSP-2	ALSP	cerebellum	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089514	ALSP-1	ALSP	white matter	0.0	0.0
+Porcine bastrovirus	STAT_self	SRR33089515	Control-2	Control	cerebellum	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089488	ALSP-6	ALSP	white matter	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089489	ALSP-6	ALSP	occipital cortex	14.0	0.021812399572012052
+Pasteurella multocida	STAT_total	SRR33089490	Control-2	Control	white matter	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089491	Control-3	Control	cerebellum	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089492	Control-3	Control	frontal cortex	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089493	Control-3	Control	white matter	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089494	ALSP-1	ALSP	cerebellum	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089495	ALSP-1	ALSP	frontal cortex	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089496	ALSP-1	ALSP	occipital cortex	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089497	ALSP-6	ALSP	subcortical	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089498	ALSP-6	ALSP	frontal cortex	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089499	ALSP-5	ALSP	occipital cortex	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089500	ALSP-5	ALSP	white matter	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089501	ALSP-5	ALSP	subcortical	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089502	ALSP-5	ALSP	frontal cortex	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089503	ALSP-4	ALSP	frontal cortex	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089504	Control-2	Control	frontal cortex	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089505	ALSP-3	ALSP	basal ganglia	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089506	ALSP-3	ALSP	parietal cortex	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089507	ALSP-3	ALSP	temporal cortex	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089508	ALSP-3	ALSP	frontal cortex	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089509	Control-13	Control	occipital cortex	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089510	ALSP-2	ALSP	white matter	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089511	ALSP-2	ALSP	occipital cortex	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089512	ALSP-2	ALSP	frontal cortex	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089513	ALSP-2	ALSP	cerebellum	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089514	ALSP-1	ALSP	white matter	0.0	0.0
+Pasteurella multocida	STAT_total	SRR33089515	Control-2	Control	cerebellum	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089488	ALSP-6	ALSP	white matter	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089489	ALSP-6	ALSP	occipital cortex	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089490	Control-2	Control	white matter	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089491	Control-3	Control	cerebellum	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089492	Control-3	Control	frontal cortex	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089493	Control-3	Control	white matter	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089494	ALSP-1	ALSP	cerebellum	2.0	0.0032637134302949955
+Porcine bastrovirus	STAT_total	SRR33089495	ALSP-1	ALSP	frontal cortex	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089496	ALSP-1	ALSP	occipital cortex	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089497	ALSP-6	ALSP	subcortical	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089498	ALSP-6	ALSP	frontal cortex	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089499	ALSP-5	ALSP	occipital cortex	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089500	ALSP-5	ALSP	white matter	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089501	ALSP-5	ALSP	subcortical	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089502	ALSP-5	ALSP	frontal cortex	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089503	ALSP-4	ALSP	frontal cortex	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089504	Control-2	Control	frontal cortex	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089505	ALSP-3	ALSP	basal ganglia	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089506	ALSP-3	ALSP	parietal cortex	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089507	ALSP-3	ALSP	temporal cortex	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089508	ALSP-3	ALSP	frontal cortex	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089509	Control-13	Control	occipital cortex	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089510	ALSP-2	ALSP	white matter	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089511	ALSP-2	ALSP	occipital cortex	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089512	ALSP-2	ALSP	frontal cortex	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089513	ALSP-2	ALSP	cerebellum	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089514	ALSP-1	ALSP	white matter	0.0	0.0
+Porcine bastrovirus	STAT_total	SRR33089515	Control-2	Control	cerebellum	0.0	0.0

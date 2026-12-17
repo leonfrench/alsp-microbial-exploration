@@ -1,0 +1,10 @@
+isolate	disease	age	sex	country	libraries	regions
+ALSP-1	ALSP	57	male	Japan	4	cerebellum; frontal cortex; occipital cortex; white matter
+ALSP-2	ALSP	52	male	Japan	4	white matter; occipital cortex; frontal cortex; cerebellum
+ALSP-3	ALSP	45	female	USA	4	basal ganglia; parietal cortex; temporal cortex; frontal cortex
+ALSP-4	ALSP	44	female	USA	1	frontal cortex
+ALSP-5	ALSP	45	female	Germany	4	occipital cortex; white matter; subcortical; frontal cortex
+ALSP-6	ALSP	51	male	Germany	4	white matter; occipital cortex; subcortical; frontal cortex
+Control-13	Control	75	female	Japan	1	occipital cortex
+Control-2	Control	51	male	Japan	3	white matter; frontal cortex; cerebellum
+Control-3	Control	64	male	Japan	3	cerebellum; frontal cortex; white matter
